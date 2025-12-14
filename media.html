@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images, Audio, and Video</title>
+    <style>
+        img, video {
+            max-width: 100%;
+            height: auto;
+        }
+        @media screen and (max-width: 700px) {
+            img, video {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Its your boy with video, audio and Image.</h1>
+
+    <!-- Image Section -->
+    <h2><strong>Image</strong></h2>
+    <img src="logo.webp" alt="flower" width="300">
+
+    <!-- Audio Section -->
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="cat sound.mp3" type="audio/mp4">
+    </audio>
+
+    <!-- Video Section -->
+    <h2>Video</h2>
+    <video width="400" controls>
+        <source src="cat video.mp4" type="video/mp4">
+    </video>
+
+</body>
+</html>
